@@ -1,0 +1,50 @@
+[
+	{
+		"inputs": [
+			{
+				"internalType": "address",
+				"name": "asset",
+				"type": "address"
+			},
+			{
+				"internalType": "uint256",
+				"name": "amount",
+				"type": "uint256"
+			},
+			{
+				"internalType": "address",
+				"name": "token0",
+				"type": "address"
+			},
+			{
+				"internalType": "address",
+				"name": "token1",
+				"type": "address"
+			},
+			{
+				"internalType": "address",
+				"name": "token2",
+				"type": "address"
+			},
+			{
+				"internalType": "address",
+				"name": "dex0",
+				"type": "address"
+			},
+			{
+				"internalType": "address",
+				"name": "dex1",
+				"type": "address"
+			},
+			{
+				"internalType": "address",
+				"name": "dex2",
+				"type": "address"
+			}
+		],
+		"name": "flashLoan",
+		"outputs": [],
+		"stateMutability": "nonpayable",
+		"type": "function"
+	}
+]
